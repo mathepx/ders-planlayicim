@@ -64,7 +64,7 @@ const App = {
   },
   welcome() {
     this.modal('Ders Planlayıcım\'a hoş geldiniz', h('div', null,
-      h('p', null, 'Ücretsiz, kurulum gerektirmeyen, her işletim sisteminde tarayıcıda çalışan ders dağıtım programı. Verileriniz yalnızca bu bilgisayarda saklanır.'),
+      h('p', null, 'Ücretsiz ders dağıtım programı: bilgisayarda tarayıcıda, telefon ve tablette uygulama olarak çalışır. İnternet gerekmez; verileriniz yalnızca bu cihazda saklanır.'),
       h('ol', null, h('li', null, 'Okul bilgileri, gün ve ders saati sayısı'), h('li', null, 'Dersler, öğretmenler, sınıflar, derslikler'),
         h('li', null, 'Ders atamaları (Excel\'den yapıştırarak toplu eklenebilir)'), h('li', null, 'Elinizde eski bir program varsa (PDF, Excel, fotoğraf) "Dosyadan Aktar" ile öğretmen, ders ve atamaları tek seferde alın'), h('li', null, 'Programı oluştur → sürükle-bırak ile düzelt → yazdır'))),
     [['Örnek okulla dene', () => { Model.demo(); this.touch(); this.go('olustur'); }, 'primary'], ['Boş başla', () => {}]]);
@@ -137,7 +137,7 @@ const App = {
         field('Okul adı', txt('name')), field('Öğretim yılı', txt('year')), field('Okul müdürü (çıktılarda imza için)', txt('principal')))),
       this.section('Haftalık zaman yapısı', h('div', { class: 'grid2' },
         field('Haftada kaç gün ders var?', h('select', { onchange: e => { sc.days = +e.target.value; this.touch(); this.render(); } },
-          [5, 6, 7].map(n => h('option', { value: n, selected: sc.days === n }, n + ' gün (' + DAY_NAMES.slice(0, n).map(d => d.slice(0, 3)).join(', ') + ')')))),
+          [5, 6, 7].map(n => h('option', { value: n, selected: sc.days === n }, n + ' gün (' + DAY_SHORT.slice(0, n).join(', ') + ')')))),
         field('Günde en fazla kaç ders saati?', this.num(sc.periods, v => {
           v = Math.max(1, Math.min(16, v | 0)); const old = sc.periods; sc.periods = v;
           if (v > old) { const def = defaultTimes(v); for (let i = old; i < v; i++) sc.times[i] = sc.times[i] || def[i]; }
@@ -831,7 +831,7 @@ const App = {
         btn('Excel (.xls) – tüm programlar', () => Output.excel(), 'primary'),
         btn('Yedek dosyası (.json)', () => Output.downloadJSON()),
         btn('Ders atamaları (.csv)', () => Output.lessonsCSV())),
-        h('p', { class: 'hint' }, 'Excel dosyasında çarşaf listeler ve her sınıf/öğretmen için ayrı sayfa bulunur. Yedek dosyası, başka bir bilgisayarda "Aç…" ile açılabilir.')));
+        h('p', { class: 'hint' }, 'Excel dosyasında çarşaf listeler ve her sınıf/öğretmen için ayrı sayfa bulunur. Yedek dosyası, başka bir cihazda "Aç…" ile açılabilir.')));
   },
 };
 

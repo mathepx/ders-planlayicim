@@ -4,6 +4,8 @@
  * Zaman dilimleri "gün-saat" ("0-3" = Pazartesi 4. saat) olarak saklanır; gün/saat sayısı değişse de bozulmaz.
  */
 const DAY_NAMES = ['Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi', 'Pazar'];
+// Kısaltmalar (ilk üç harf Pazartesi/Pazar'ı ayırt etmez)
+const DAY_SHORT = ['Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt', 'Paz'];
 
 const DEFAULT_WEIGHTS = { cGap: 60, cStart: 40, cBal: 8, tGap: 10, tMax: 80, free: 30, early: 5 };
 

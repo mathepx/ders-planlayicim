@@ -108,7 +108,7 @@ const Output = {
     const sheetXML = (name, rows, widths) => `<Worksheet ss:Name="${x(sheetName(name))}"><Table>${(widths || []).map(w => `<Column ss:Width="${w}"/>`).join('')}${rows.map(r => `<Row>${r}</Row>`).join('')}</Table></Worksheet>`;
     const { X } = App.ensureCtx();
     for (const k of ['classes', 'teachers']) {
-      const head = cell(k === 'classes' ? 'Sınıf' : 'Öğretmen', 'h') + Array.from({ length: D * P }, (_, s) => cell(DAY_NAMES[Math.floor(s / P)].slice(0, 3) + ' ' + (s % P + 1), 'h')).join('');
+      const head = cell(k === 'classes' ? 'Sınıf' : 'Öğretmen', 'h') + Array.from({ length: D * P }, (_, s) => cell(DAY_SHORT[Math.floor(s / P)] + ' ' + (s % P + 1), 'h')).join('');
       const rows = [head];
       st[k].forEach((e, idx) => {
         const cells = new Array(D * P).fill('');
