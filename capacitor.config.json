@@ -1,0 +1,10 @@
+{
+  "appId": "com.mathepx.dersplanlayicim",
+  "appName": "Ders Planlayıcım",
+  "webDir": "www",
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "native"
+    }
+  }
+}

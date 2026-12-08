@@ -1,0 +1,5 @@
+Bu klasördeki üçüncü taraf kütüphaneler (çevrimdışı çalışma için projeye dahil edilmiştir):
+- SheetJS Community Edition 0.18.5 (xlsx.full.min.js) – Apache License 2.0
+- PDF.js 3.11.174 (pdf.min.js, pdf.worker.min.js) – Apache License 2.0, Mozilla
+- Tesseract.js 5.1.1 ve tesseract.js-core 5 (ocr/tesseract.min.js, ocr/ocr-worker.js) – Apache License 2.0
+- Tesseract Türkçe dil verisi tessdata_best_int (ocr/tur-data.js) – Apache License 2.0

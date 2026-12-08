@@ -1,0 +1,36 @@
+DersPlan - Ders Dagitim Programi
+================================
+
+NASIL ACILIR?
+  1. Bu zip dosyasini bir klasore cikarin (sag tik > Tumunu ayikla).
+     Zip'in icinden dogrudan acmayin.
+  2. Cikan klasordeki "index.html" dosyasina cift tiklayin.
+     Program Chrome, Edge veya Firefox'ta acilir. Kurulum ve internet gerekmez.
+  3. Ilk acilista "Ornek okulla dene" ile hazir bir okul uzerinde denemeler yapabilirsiniz.
+
+ADIMLAR (soldaki menu sirasiyla)
+  1. Okul & Kisitlar   : gun sayisi, gunluk ders saati, tercihlerin onemi
+     Dosyadan Aktar    : elinizdeki ders programini (PDF, Excel, JPG/PNG fotograf)
+                          surukleyip birakin; ogretmen, ders, sinif ve atamalar
+                          otomatik cikarilir, kontrol edip "ice aktar" deyin.
+                          ("lib" klasoru program klasorunde kalmalidir.)
+  2. Dersler / Ogretmenler / Siniflar / Derslikler
+                        : kapali saatleri uygunluk tablosunda isaretleyin
+                          "Toplu ekle" ile liste yapistirin (sinif araligi: 9-A..F)
+  3. Ders Atamalari    : tek tek veya Excel'den kopyala-yapistir
+                          (Sinif | Ders | Ogretmen | Saat | Dagilim | Grup | Derslik)
+  4. Programi Olustur  : once on kontrol sorunlari listeler, sonra programi olusturur
+  5. Program           : dersleri surukleyip birakarak duzeltin, onemlileri kilitleyin
+  6. Yazdir / Aktar    : sinif ve ogretmen programlari (teblig imzali), carsaf liste,
+                          Excel, PDF (yazdir penceresinde "PDF olarak kaydet")
+
+VERILER NEREDE SAKLANIR?
+  Veriler yalnizca bu bilgisayardaki tarayicida otomatik saklanir; internete gonderilmez.
+  - Duzenli olarak ust menudeki "Yedekle" ile .json yedek alin.
+  - Baska bilgisayarda devam etmek icin o yedegi "Ac..." ile acin.
+  - Tarayici gecmisi/site verileri silinirse yedeksiz veriler kaybolur.
+
+GERI BILDIRIM
+  Denedikten sonra goruslerinizi (eksik kural, hatali yerlesim, istenen cikti) iletin.
+
+Ayrintili bilgi ve aSc/FET karsilastirmasi: README.md
